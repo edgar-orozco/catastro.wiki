@@ -1,5 +1,3 @@
-## Layout default
-
 El layout default o plantilla principal, o "master page" como suele conocerse en algunos frameworks es la base de la presentación de los elementos comunes del sistema. 
 
 Se encuentra en el path: [app/views/layouts/default.blade.php](https://github.com/edgar-orozco/catastro/blob/staging/app/views/layouts/default.blade.php) Se compone de las siguientes secciones sustituíbles por cada plantilla que extienda su contenido:
