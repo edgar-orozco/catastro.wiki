@@ -13,19 +13,22 @@ Supongamos que requerimos meter un menú de dos niveles con la etiqueta principa
 
 Para ello realizamos los siguientes pasos:
 1. Creamos el permiso "crear_linea_captura" desde el administrador de permisos.
+
 2. Asociamos el permiso al rol "Administrador" desde el administrador de roles.
+
 3. Creamos un directorio "lineacaptura" en el directo "views"
+
 4. Creamos una plantilla menu.blade.php con una lista html y validación de rol y permiso dentro del mismo de la siguiente forma:
+___
 
-    @if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))
-
+    `@if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))`
     <li class="dropdown @if(Request::is('lineacaptura/*')) active @endif">
-
+        
         <a data-toggle="dropdown" class="dropdown-toggle" href="#">
             Línea de captura 
             <b class="caret"></b>
         </a>
-
+        
         <ul role="menu" class="dropdown-menu">
 
             <li class="@if(Request::is('lineacaptura/pago')) active @endif">
@@ -34,15 +37,15 @@ Para ello realizamos los siguientes pasos:
                     Pago de derechos
                 </a>
             </li>
-
+            
             <li class="@if(Request::is('lineacaptura/adeudo')) active @endif">
-                <a href="{{URL::to('lineacaptura/adeudo')}}">
+                <a href="{{URL::to('admin/permission')}}">
                     <i class="glyphicon glyphicon-lock"></i>&nbsp;
                     Pago de adeudo
                 </a>
             </li>
-
+            
         </ul>
-
+        
     </li>
-    @endif
+`@endif`
