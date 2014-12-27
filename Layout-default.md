@@ -1,5 +1,7 @@
 El layout default o plantilla principal, o "master page" como suele conocerse en algunos frameworks es la base de la presentación de los elementos comunes del sistema. 
 
+En esta plantilla se cargan los CSS principales del framework bootstrap, los CSS comunes de la aplicación y los js principales jQuery y angular que se pueden requerir en todas las vistas del sistema.
+
 Se encuentra en el path: [app/views/layouts/default.blade.php](https://github.com/edgar-orozco/catastro/blob/staging/app/views/layouts/default.blade.php) Se compone de las siguientes secciones sustituíbles por cada plantilla que extienda su contenido:
 
 * Sección **title**: Presenta el título de la página, su contenido es parte del tag head de nuestro HTML
