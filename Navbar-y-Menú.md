@@ -19,7 +19,6 @@ Para ello realizamos los siguientes pasos:
 3. Creamos un directorio "lineacaptura" en el directorio "views"
 
 4. Creamos una plantilla menu.blade.php con una lista html y validación de rol y permiso dentro del mismo de la siguiente forma:
-___
 
     `@if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))`
     
@@ -50,3 +49,5 @@ ___
         
     </li>
 `@endif`
+
+5. Cerrar sesión y loguearse nuevamente en el sistema con el rol que pueda ver el permiso. Es importante abrir y cerrar sesión puesto que el menú se guarda en sesión de inicio, por lo que un nuevo menú no será visible si no se regenera la sesión inicial.
