@@ -50,4 +50,4 @@ Para ello realizamos los siguientes pasos:
     </li>
 `@endif`
 
-5. Cerrar sesión y loguearse nuevamente en el sistema con el rol que pueda ver el permiso. Es importante abrir y cerrar sesión puesto que el menú se guarda en sesión de inicio, por lo que un nuevo menú no será visible si no se regenera la sesión inicial.
+5. Cerrar sesión y loguearse nuevamente en el sistema con el rol que pueda ver el permiso. **Es importante abrir y cerrar sesión puesto que el menú se guarda en sesión de inicio, por lo que un nuevo menú no será visible si no se regenera la sesión inicial.**
