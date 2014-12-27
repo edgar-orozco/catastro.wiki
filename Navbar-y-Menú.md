@@ -16,7 +16,7 @@ Para ello realizamos los siguientes pasos:
 
 2. Asociamos el permiso al rol "Administrador" desde el administrador de roles.
 
-3. Creamos un directorio "lineacaptura" en el directo "views"
+3. Creamos un directorio "lineacaptura" en el directorio "views"
 
 4. Creamos una plantilla menu.blade.php con una lista html y validación de rol y permiso dentro del mismo de la siguiente forma:
 ___
