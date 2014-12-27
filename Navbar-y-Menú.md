@@ -22,7 +22,8 @@ Para ello realizamos los siguientes pasos:
 ___
 
     `@if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))`
-    <li class="dropdown @if(Request::is('lineacaptura/*')) active @endif">
+    
+     <li class="dropdown @if(Request::is('lineacaptura/*')) active @endif">
         
         <a data-toggle="dropdown" class="dropdown-toggle" href="#">
             Línea de captura 
