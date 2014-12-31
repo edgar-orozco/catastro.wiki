@@ -51,3 +51,5 @@ Para ello realizamos los siguientes pasos:
 `@endif`
 
 5. Cerrar sesión y loguearse nuevamente en el sistema con el rol que pueda ver el permiso. **Es importante abrir y cerrar sesión puesto que el menú se guarda en sesión de inicio, por lo que un nuevo menú no será visible si no se regenera la sesión inicial.**
+
+6. De requerirse una estructura con mayor anidación, iconos, u otro tipo de controles como input de búsqueda puede agregarse siguiendo las reglas de markup y clases de [Bootstrap 3](http://getbootstrap.com/components/#navbar)
