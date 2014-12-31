@@ -1,13 +1,13 @@
-El navbar principal del menú base se encuentra en la plantilla principal. Los elementos comunes son:
+El navbar del menú base se encuentra en la [plantilla principal](https://github.com/edgar-orozco/catastro/blob/staging/app/views/layouts/default.blade.php). Los elementos comunes son:
 
 * Nombre del sistema
 * Liga al "home"
-* Liga para mostrar y editar datos de usuario
+* Liga para mostrar y editar datos de usuario (Perfil de usuario y cambio de password)
 * Botón para salir del sistema.
 
 Pueden agregarse más elementos a la barra de menú de forma automática creando una plantilla con el nombre: menu.blade.php dentro del directorio en el que estemos trabajando.
 
-Ejemplo:
+**Ejemplo:**
 
 Supongamos que requerimos meter un menú de dos niveles con la etiqueta principal "Línea de captura" y dentro de este menú los elementos "Pago de derechos" y "Pago de adeudo" que sean accesibles sólo al rol "Administrador" o a los usuarios que tengan el permiso para "crear_linea_captura".
 
