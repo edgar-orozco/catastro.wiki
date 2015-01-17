@@ -11,7 +11,7 @@ Este permiso posteriormente puede agregarse a un rol y puede evaluarse directame
 Supongamos que se desea saber si un usuario tiene permiso para "consultar_predial" por lo que podemos hacer lo siguiente desde algún controlador o desde alguna plantilla blade:
 
     if ( Auth::user()->can("consultar_predial") ) {
-        //El usuario tiene permiso.
+        //El usuario tiene permiso para consultar_predial.
     }
 
 Para asignar el permiso a un rol se debe entrar como administrador o super usuario, modificar o crear un rol y seleccionar el permiso de la lista de permisos y oprimir el botón "Guardar"
@@ -19,5 +19,10 @@ Para asignar el permiso a un rol se debe entrar como administrador o super usuar
 Para saber si un usuario tiene determinado rol se puede hacer lo siguiente desde un controlador o desde una plantilla blade:
 
     if ( Auth::user()->hasRole("Administrador") ) {
-        //El usuario es un Administrador
+        //El usuario tiene el rol Administrador
     }
+
+** Diagrama ER **
+A continuación un diagrama que muestra las relaciones entre las entidades involucradas en los procesos de autenticación, roles y permisos.
+
+![Diagrama ERD auth, roles y permisos.](https://drive.google.com/file/d/0B8oA5mJXNTfgdk1kaUJHdC00Wlk/view?usp=sharing)
