@@ -26,4 +26,4 @@ Para saber si un usuario tiene determinado rol se puede hacer lo siguiente desde
 
 A continuación un diagrama que muestra las relaciones entre las entidades involucradas en los procesos de autenticación, roles y permisos.
 
-[Diagrama ERD auth, roles y permisos.](https://drive.google.com/file/d/0B8oA5mJXNTfgdk1kaUJHdC00Wlk/view?usp=sharing)
+[Diagrama ERD auth, roles y permisos.](https://drive.google.com/file/d/0B8oA5mJXNTfgdlM4V2tGTkI0RTQ/view?usp=sharing)
