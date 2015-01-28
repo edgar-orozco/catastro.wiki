@@ -19,8 +19,8 @@ Para ello realizamos los siguientes pasos:
 3. Creamos un directorio "lineacaptura" en el directorio "views"
 
 4. Creamos una plantilla menu.blade.php con una lista html y validación de rol y permiso dentro del mismo de la siguiente forma:
-
-    `@if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))`
+```php
+@if(!Auth::guest() && ( Auth::user()->hasRole("Administrador") || Auth::user()->can("crear_linea_captura")))
     
      <li class="dropdown @if(Request::is('lineacaptura/*')) active @endif">
         
@@ -48,8 +48,8 @@ Para ello realizamos los siguientes pasos:
         </ul>
         
     </li>
-`@endif`
-
+@endif
+```
 5. Cerrar sesión y loguearse nuevamente en el sistema con el rol que pueda ver el permiso. **Es importante abrir y cerrar sesión puesto que el menú se guarda en sesión de inicio, por lo que un nuevo menú no será visible si no se regenera la sesión inicial.**
 
 6. De requerirse una estructura con mayor anidación, iconos, u otro tipo de controles como input de búsqueda puede agregarse siguiendo las reglas de markup y clases de [Bootstrap 3](http://getbootstrap.com/components/#navbar)
