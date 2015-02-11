@@ -14,7 +14,8 @@ Procederemos de la siguiente manera:
 `php artisan generate:migration create_mistoredproc_function`
 
 Este comando genera un archivo dentro de la estructura del proyecto en ***app/database/migrations***
-Dentro de los métodos ***up()*** y ***down()***:
+
+Dentro de los métodos ***up()*** y ***down()*** que se generaron podemos construir lo siguiente:
 
 ```php
 	public function up()
