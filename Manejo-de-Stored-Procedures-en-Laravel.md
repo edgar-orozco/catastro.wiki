@@ -16,8 +16,8 @@ Procederemos de la siguiente manera:
 Este comando genera un archivo dentro de la estructura del proyecto en ***app/database/migrations***
 Dentro de los métodos ***up()*** y ***down()***:
 
-
-	`public function up()
+```php
+	public function up()
 	{
             $sql = <<<FinSP
     CREATE OR REPLACE FUNCTION mifuncion()
@@ -25,7 +25,7 @@ Dentro de los métodos ***up()*** y ***down()***:
      ......
     END;
     $$ LANGUAGE plpgsql;
-    FinSP;
+FinSP;
             DB::connection()->getPdo()->exec($sql);
 	}
 	/**
@@ -38,26 +38,31 @@ Dentro de los métodos ***up()*** y ***down()***:
             $sql = "DROP FUNCTION IF EXISTS mifuncion();";
             DB::connection()->getPdo()->exec($sql);
 	}
-`
+```
 
 2.- Se debe ejecutar la migración para generar el SP
 
-`php artisan migrate`
+```
+php artisan migrate
+```
 
 3.- Para usar la función creada en la BD podemos proceder con los raw expressions de Laravel de la siguiente forma:
 
-`DB::select('SELECT mifuncion()');`
+```php
+DB::select('SELECT mifuncion()');`
+```
 
 Si la función acepta parámetros entonces podemos ejecutar con paso de parametros como sigue:
-
-`DB::select('SELECT mifuncion(?, ?, ?)', array($param1, $param2, $param3) );`
-
+```php
+DB::select('SELECT mifuncion(?, ?, ?)', array($param1, $param2, $param3) );
+```
 Un ejemplo completo y funcional de la creación de SP con migrations puede tomarse de la [función para el cálculo del impuesto predial](https://github.com/edgar-orozco/catastro/blob/staging/app/database/migrations/2014_10_29_140446_create_impuesto_predial_function.php)
  
 Para ejecutar la función de ejemplo desde tinker hacemos:
 
-`    [vagrant@catastro-dev html]$ php artisan tinker
+    [vagrant@catastro-dev html]$ php artisan tinker
 
+```php
      [1] > $res = DB::select("select impuesto_predial('U', 500000, 2014, 1)");
 
      // array(
@@ -65,4 +70,4 @@ Para ejecutar la función de ejemplo desde tinker hacemos:
      //     'impuesto_predial' => '939.9890000000000000'
      //   )
      // )
-`
+```
