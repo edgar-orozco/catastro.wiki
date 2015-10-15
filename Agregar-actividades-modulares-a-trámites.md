@@ -18,6 +18,8 @@ El callback se invocará siempre con tres parámetros tipo get. Ej. "tramites/so
 Sin embargo este módulo siempre recibirá los parámetros tramite_id, tipoactividad_id, departamento_id, 
 El módulo deberá ser responsable de almacenar en la tabla de actividades la nueva entrada de actividad, independientemente de sus operaciones normales.
 
+Opcionalmente extender el layout **hooktramite** en las plantillas del módulo, esto para desaparecer encabezado, menú y pié de página que de otra forma se duplicaría. Lo que se desea en esta parte es sólo dejar la funcionalidad correspondiente al nuevo módulo.
+
 3. Una vez guardados los datos necesarios para el módulo deberá regresar a pantalla un pequeño código javascript para indicar que ha finalizado su operación.
 
 4. Crear una vista de consulta de sus datos guardados o modificados, unicamente de consulta esta ruta debe ser la que se use en el campo getter
