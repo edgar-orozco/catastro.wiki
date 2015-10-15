@@ -14,6 +14,9 @@ El callback se invocará siempre con tres parámetros tipo get. Ej. "tramites/so
 
 **getter**: Es la ruta que muestra los datos o una pantalla con nuevas acciones cuando la actividad ha sido guardada, como el callback siempre se invocará con los tres parámetros más el id de la actividad en la que fue gnerada la acción.
 
+**estatus_id**: Es el estado que le va a conferir esta actividad al trámite en general. Es un valor del catalogo **estatus_tramites**, pej. id = 2 quiere decir que esta actividad va a dejar el trámite en estado "En proceso"
+Un estatus_id = 3 dejaría al trámite como finalizado.
+
 2. Crear módulo que atiende la acción como cualquier otro módulo funcional.
 Sin embargo este módulo siempre recibirá los parámetros tramite_id, tipoactividad_id, departamento_id, 
 El módulo deberá ser responsable de almacenar en la tabla de actividades la nueva entrada de actividad, independientemente de sus operaciones normales.
